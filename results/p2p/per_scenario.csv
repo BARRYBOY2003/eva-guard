@@ -1,0 +1,8 @@
+method,normal,eclipse,p2p_dos,legit_tx_burst,honest_churn,network_degradation,node_restart
+B1 : ML seul,0.125,1.0,0.875,0.75,0.0,0.0,1.0
+B1b : ML seul (RF + IF),0.25,1.0,1.0,1.0,0.25,0.5,1.0
+B2 : ML + LLM/RAG,0.0,0.125,0.125,0.0,0.0,0.0,0.0
+EVA-Guard (proposition),0.0,0.75,1.0,0.75,0.0,0.0,0.0
+sans contre-preuves,0.0,0.75,1.0,1.0,0.0,0.0,0.0
+1 source suffit,0.0,0.75,1.0,0.75,0.0,0.0,0.0
+sans confirmation,0.0,0.0,0.625,0.0,0.0,0.0,0.0

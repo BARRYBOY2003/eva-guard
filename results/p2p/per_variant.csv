@@ -1,0 +1,11 @@
+scenario,eclipse,eclipse,eclipse,eclipse,eclipse,eclipse,p2p_dos,p2p_dos,p2p_dos
+variant,squat,squat,squat,restart,restart,restart,,,
+intensity,low,medium,high,low,medium,high,low,medium,high
+method,,,,,,,,,
+B1 : ML seul,1.0,1.0,1.0,1.0,1.0,1.0,0.5,1.0,1.0
+B1b : ML seul (RF + IF),1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+B2 : ML + LLM/RAG,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0,0.3333333333333333
+EVA-Guard (proposition),0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+sans contre-preuves,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+1 source suffit,0.0,0.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+sans confirmation,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.6666666666666666,1.0

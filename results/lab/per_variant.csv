@@ -1,0 +1,10 @@
+variant,heavy,heavy,heavy,light,light,light,distributed,distributed,distributed
+intensity,low,medium,high,low,medium,high,low,medium,high
+method,,,,,,,,,
+B1 : ML seul,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+B1b : ML seul (RF + IF),1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0
+B2 : ML + LLM/RAG,0.0,0.5,0.0,1.0,1.0,1.0,1.0,1.0,1.0
+EVA-Guard (proposition),0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+sans contre-preuves,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+1 source suffit,0.0,1.0,1.0,0.0,0.0,0.0,0.0,0.0,0.0
+sans confirmation,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0,1.0

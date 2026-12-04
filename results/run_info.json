@@ -1,0 +1,34 @@
+{
+ "seeds": [
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "protocols": [
+  "open",
+  "closed"
+ ],
+ "methods": [
+  "B1 : ML seul",
+  "B1b : ML seul (RF + IF)",
+  "B2 : ML + LLM/RAG",
+  "B2b : ML (RF) + LLM/RAG",
+  "EVA-Guard (proposition)",
+  "sans RAG",
+  "sans corr\u00e9lation",
+  "sans confirmation",
+  "sans contre-preuves",
+  "k = 2 preuves",
+  "k = 4 preuves",
+  "1 source suffit",
+  "sans nouvelle tentative",
+  "H1 seulement",
+  "d\u00e9tection RF seule (sans IF)"
+ ],
+ "llm": "offline",
+ "limit": null,
+ "elapsed_s": 69.8,
+ "date": "2026-11-29 01:33"
+}

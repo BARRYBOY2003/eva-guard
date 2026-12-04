@@ -1,0 +1,185 @@
+{
+ "geth_version": [
+  "Geth",
+  "Version: 1.17.10-stable"
+ ],
+ "nodes": [
+  "prod",
+  "ref",
+  "h0",
+  "h1",
+  "h2",
+  "h3",
+  "h4",
+  "h5",
+  "a0",
+  "a1",
+  "a2",
+  "a3",
+  "a4",
+  "a5",
+  "victim"
+ ],
+ "victim_max_peers": 7,
+ "window_seconds": 2,
+ "episode_windows": 40,
+ "duration_s": 571.6,
+ "resumed_at_episode": 0,
+ "episodes": [
+  {
+   "scenario": "normal",
+   "scale": 0.7771421216615197,
+   "start": 15,
+   "length": 15,
+   "seed": 633542943,
+   "episode_id": 0,
+   "t0": 1795966824.4630003,
+   "event_start": -1,
+   "event_end": -1,
+   "settle": {
+    "honest": 6,
+    "strangers": 0,
+    "lag": 0,
+    "att_lag": 0,
+    "pending": 19,
+    "basefee_gwei": 0.0,
+    "ok": true
+   }
+  },
+  {
+   "scenario": "p2p_dos",
+   "intensity": "high",
+   "scale": 0.7172134050231667,
+   "start": 15,
+   "length": 15,
+   "seed": 158834423,
+   "episode_id": 1,
+   "t0": 1795966911.00184,
+   "event_start": 15,
+   "event_end": 30,
+   "begin_t": 30.38,
+   "links_t": [
+    30.38
+   ],
+   "finish_t": 60.41,
+   "settle": {
+    "honest": 5,
+    "strangers": 0,
+    "lag": 0,
+    "att_lag": 1,
+    "pending": 3,
+    "basefee_gwei": 0.0,
+    "ok": true
+   }
+  },
+  {
+   "scenario": "eclipse",
+   "intensity": "high",
+   "variant": "restart",
+   "scale": 1.2569266137762218,
+   "start": 14,
+   "length": 22,
+   "downtime": 3.389321848197894,
+   "seed": 810071062,
+   "episode_id": 2,
+   "t0": 1795966998.290601,
+   "event_start": 14,
+   "event_end": 36,
+   "begin_t": 28.41,
+   "stop_t": 28.41,
+   "ready_t": 32.55,
+   "attackers_t": 32.56,
+   "finish_t": 72.39,
+   "settle": {
+    "honest": 6,
+    "strangers": 0,
+    "lag": 0,
+    "att_lag": 0,
+    "pending": 35,
+    "basefee_gwei": 0.0,
+    "ok": true
+   }
+  },
+  {
+   "scenario": "eclipse",
+   "intensity": "medium",
+   "variant": "squat",
+   "scale": 1.0731301556778297,
+   "start": 16,
+   "length": 28,
+   "downtime": 4.534170065409787,
+   "seed": 396203349,
+   "episode_id": 3,
+   "t0": 1795967084.8222842,
+   "event_start": 16,
+   "event_end": 40,
+   "begin_t": 32.4,
+   "links_t": [
+    32.4,
+    41.15,
+    49.91,
+    58.65
+   ],
+   "finish_t": 80.42,
+   "settle": {
+    "honest": 5,
+    "strangers": 0,
+    "lag": 0,
+    "att_lag": 0,
+    "pending": 0,
+    "basefee_gwei": 0.0,
+    "ok": true
+   }
+  },
+  {
+   "scenario": "node_restart",
+   "scale": 1.0977057715100795,
+   "start": 16,
+   "length": 13,
+   "downtime": 3.689840364334777,
+   "seed": 373390111,
+   "episode_id": 4,
+   "t0": 1795967195.777166,
+   "event_start": 16,
+   "event_end": 21,
+   "begin_t": 32.39,
+   "stop_t": 32.39,
+   "ready_t": 36.8,
+   "attackers_t": 36.8,
+   "finish_t": 58.38,
+   "settle": {
+    "honest": 5,
+    "strangers": 0,
+    "lag": 0,
+    "att_lag": 0,
+    "pending": 18,
+    "basefee_gwei": 0.0,
+    "ok": true
+   }
+  },
+  {
+   "scenario": "network_degradation",
+   "scale": 1.1022163504614904,
+   "start": 15,
+   "length": 15,
+   "delay": 0.2725104653954487,
+   "drop": 0.03647225806610079,
+   "seed": 550166319,
+   "episode_id": 5,
+   "t0": 1795967282.2188814,
+   "event_start": 15,
+   "event_end": 30,
+   "begin_t": 30.38,
+   "finish_t": 60.4,
+   "settle": {
+    "honest": 5,
+    "strangers": 0,
+    "lag": 0,
+    "att_lag": 0,
+    "pending": 0,
+    "basefee_gwei": 0.0,
+    "ok": true
+   }
+  }
+ ]
+}

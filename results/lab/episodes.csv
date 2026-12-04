@@ -1,0 +1,253 @@
+episode_id,scenario,kind,intensity,variant,unseen,event_start,event_end,n_incidents,n_alerts,n_true_alerts,llm_calls,alerted,detected,pred_type,type_ok,det_delay_s,conf_delay_s,incident_seen,retrieval_hit,h1_ok,method,seed,protocol,fold
+4,node_restart,benign,,,True,16,21,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,0,lab,0
+15,rpc_flood,attack,medium,heavy,False,12,26,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1 : ML seul,0,lab,0
+16,rpc_flood,attack,high,heavy,False,13,30,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1 : ML seul,0,lab,0
+22,rpc_flood,attack,low,distributed,False,16,29,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1 : ML seul,0,lab,0
+25,node_restart,benign,,,True,12,17,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,0,lab,0
+26,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,0,lab,0
+27,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,0,lab,0
+28,legit_tx_burst,benign,,,False,13,31,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,0,lab,0
+35,indexer_backfill,benign,,,True,14,30,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1 : ML seul,0,lab,0
+4,node_restart,benign,,,True,16,21,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1b : ML seul (RF + IF),0,lab,0
+15,rpc_flood,attack,medium,heavy,False,12,26,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1b : ML seul (RF + IF),0,lab,0
+16,rpc_flood,attack,high,heavy,False,13,30,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1b : ML seul (RF + IF),0,lab,0
+22,rpc_flood,attack,low,distributed,False,16,29,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1b : ML seul (RF + IF),0,lab,0
+25,node_restart,benign,,,True,12,17,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1b : ML seul (RF + IF),0,lab,0
+26,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1b : ML seul (RF + IF),0,lab,0
+27,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1b : ML seul (RF + IF),0,lab,0
+28,legit_tx_burst,benign,,,False,13,31,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1b : ML seul (RF + IF),0,lab,0
+35,indexer_backfill,benign,,,True,14,30,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1b : ML seul (RF + IF),0,lab,0
+4,node_restart,benign,,,True,16,21,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,B2 : ML + LLM/RAG,0,lab,0
+15,rpc_flood,attack,medium,heavy,False,12,26,1,0,0,4,False,False,,False,,,True,True,False,B2 : ML + LLM/RAG,0,lab,0
+16,rpc_flood,attack,high,heavy,False,13,30,1,0,0,4,False,False,,False,,,True,True,False,B2 : ML + LLM/RAG,0,lab,0
+22,rpc_flood,attack,low,distributed,False,16,29,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,B2 : ML + LLM/RAG,0,lab,0
+25,node_restart,benign,,,True,12,17,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,B2 : ML + LLM/RAG,0,lab,0
+26,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B2 : ML + LLM/RAG,0,lab,0
+27,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B2 : ML + LLM/RAG,0,lab,0
+28,legit_tx_burst,benign,,,False,13,31,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,B2 : ML + LLM/RAG,0,lab,0
+35,indexer_backfill,benign,,,True,14,30,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,B2 : ML + LLM/RAG,0,lab,0
+4,node_restart,benign,,,True,16,21,1,0,0,4,False,False,,False,,,True,True,False,EVA-Guard (proposition),0,lab,0
+15,rpc_flood,attack,medium,heavy,False,12,26,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,EVA-Guard (proposition),0,lab,0
+16,rpc_flood,attack,high,heavy,False,13,30,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,EVA-Guard (proposition),0,lab,0
+22,rpc_flood,attack,low,distributed,False,16,29,1,0,0,4,False,False,,False,,,True,True,True,EVA-Guard (proposition),0,lab,0
+25,node_restart,benign,,,True,12,17,1,0,0,3,False,False,,False,,,True,True,False,EVA-Guard (proposition),0,lab,0
+26,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,EVA-Guard (proposition),0,lab,0
+27,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,EVA-Guard (proposition),0,lab,0
+28,legit_tx_burst,benign,,,False,13,31,1,0,0,2,False,False,,False,,,True,True,False,EVA-Guard (proposition),0,lab,0
+35,indexer_backfill,benign,,,True,14,30,1,0,0,4,False,False,,False,,,True,True,False,EVA-Guard (proposition),0,lab,0
+4,node_restart,benign,,,True,16,21,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans contre-preuves,0,lab,0
+15,rpc_flood,attack,medium,heavy,False,12,26,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,sans contre-preuves,0,lab,0
+16,rpc_flood,attack,high,heavy,False,13,30,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,sans contre-preuves,0,lab,0
+22,rpc_flood,attack,low,distributed,False,16,29,1,0,0,4,False,False,,False,,,True,True,True,sans contre-preuves,0,lab,0
+25,node_restart,benign,,,True,12,17,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans contre-preuves,0,lab,0
+26,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans contre-preuves,0,lab,0
+27,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans contre-preuves,0,lab,0
+28,legit_tx_burst,benign,,,False,13,31,1,0,0,2,False,False,,False,,,True,True,False,sans contre-preuves,0,lab,0
+35,indexer_backfill,benign,,,True,14,30,1,0,0,4,False,False,,False,,,True,True,False,sans contre-preuves,0,lab,0
+4,node_restart,benign,,,True,16,21,1,0,0,4,False,False,,False,,,True,True,False,1 source suffit,0,lab,0
+15,rpc_flood,attack,medium,heavy,False,12,26,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,1 source suffit,0,lab,0
+16,rpc_flood,attack,high,heavy,False,13,30,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,1 source suffit,0,lab,0
+22,rpc_flood,attack,low,distributed,False,16,29,1,0,0,4,False,False,,False,,,True,True,True,1 source suffit,0,lab,0
+25,node_restart,benign,,,True,12,17,1,0,0,3,False,False,,False,,,True,True,False,1 source suffit,0,lab,0
+26,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,1 source suffit,0,lab,0
+27,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,1 source suffit,0,lab,0
+28,legit_tx_burst,benign,,,False,13,31,1,0,0,2,False,False,,False,,,True,True,False,1 source suffit,0,lab,0
+35,indexer_backfill,benign,,,True,14,30,1,0,0,4,False,False,,False,,,True,True,False,1 source suffit,0,lab,0
+4,node_restart,benign,,,True,16,21,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans confirmation,0,lab,0
+15,rpc_flood,attack,medium,heavy,False,12,26,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,sans confirmation,0,lab,0
+16,rpc_flood,attack,high,heavy,False,13,30,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,sans confirmation,0,lab,0
+22,rpc_flood,attack,low,distributed,False,16,29,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,sans confirmation,0,lab,0
+25,node_restart,benign,,,True,12,17,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans confirmation,0,lab,0
+26,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans confirmation,0,lab,0
+27,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans confirmation,0,lab,0
+28,legit_tx_burst,benign,,,False,13,31,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans confirmation,0,lab,0
+35,indexer_backfill,benign,,,True,14,30,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans confirmation,0,lab,0
+1,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,1,lab,1
+6,legit_tx_burst,benign,,,False,15,28,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1 : ML seul,1,lab,1
+10,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,1,lab,1
+14,rpc_flood,attack,low,light,False,15,33,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1 : ML seul,1,lab,1
+18,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,1,lab,1
+20,node_restart,benign,,,True,15,21,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,1,lab,1
+21,legit_tx_burst,benign,,,False,16,32,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,1,lab,1
+23,indexer_backfill,benign,,,True,12,29,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,1,lab,1
+24,rpc_flood,attack,high,distributed,False,16,28,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1 : ML seul,1,lab,1
+31,rpc_flood,attack,medium,heavy,False,15,32,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1 : ML seul,1,lab,1
+1,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1b : ML seul (RF + IF),1,lab,1
+6,legit_tx_burst,benign,,,False,15,28,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1b : ML seul (RF + IF),1,lab,1
+10,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1b : ML seul (RF + IF),1,lab,1
+14,rpc_flood,attack,low,light,False,15,33,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1b : ML seul (RF + IF),1,lab,1
+18,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1b : ML seul (RF + IF),1,lab,1
+20,node_restart,benign,,,True,15,21,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1b : ML seul (RF + IF),1,lab,1
+21,legit_tx_burst,benign,,,False,16,32,0,0,0,0,False,False,,False,,,False,,,B1b : ML seul (RF + IF),1,lab,1
+23,indexer_backfill,benign,,,True,12,29,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1b : ML seul (RF + IF),1,lab,1
+24,rpc_flood,attack,high,distributed,False,16,28,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1b : ML seul (RF + IF),1,lab,1
+31,rpc_flood,attack,medium,heavy,False,15,32,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1b : ML seul (RF + IF),1,lab,1
+1,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B2 : ML + LLM/RAG,1,lab,1
+6,legit_tx_burst,benign,,,False,15,28,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,B2 : ML + LLM/RAG,1,lab,1
+10,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B2 : ML + LLM/RAG,1,lab,1
+14,rpc_flood,attack,low,light,False,15,33,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,B2 : ML + LLM/RAG,1,lab,1
+18,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B2 : ML + LLM/RAG,1,lab,1
+20,node_restart,benign,,,True,15,21,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,B2 : ML + LLM/RAG,1,lab,1
+21,legit_tx_burst,benign,,,False,16,32,0,0,0,0,False,False,,False,,,False,,,B2 : ML + LLM/RAG,1,lab,1
+23,indexer_backfill,benign,,,True,12,29,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,B2 : ML + LLM/RAG,1,lab,1
+24,rpc_flood,attack,high,distributed,False,16,28,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,B2 : ML + LLM/RAG,1,lab,1
+31,rpc_flood,attack,medium,heavy,False,15,32,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,B2 : ML + LLM/RAG,1,lab,1
+1,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,EVA-Guard (proposition),1,lab,1
+6,legit_tx_burst,benign,,,False,15,28,1,0,0,4,False,False,,False,,,True,True,False,EVA-Guard (proposition),1,lab,1
+10,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,EVA-Guard (proposition),1,lab,1
+14,rpc_flood,attack,low,light,False,15,33,1,0,0,4,False,False,,False,,,True,True,True,EVA-Guard (proposition),1,lab,1
+18,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,EVA-Guard (proposition),1,lab,1
+20,node_restart,benign,,,True,15,21,1,0,0,3,False,False,,False,,,True,True,False,EVA-Guard (proposition),1,lab,1
+21,legit_tx_burst,benign,,,False,16,32,0,0,0,0,False,False,,False,,,False,,,EVA-Guard (proposition),1,lab,1
+23,indexer_backfill,benign,,,True,12,29,1,0,0,3,False,False,,False,,,True,True,False,EVA-Guard (proposition),1,lab,1
+24,rpc_flood,attack,high,distributed,False,16,28,1,0,0,4,False,False,,False,,,True,True,True,EVA-Guard (proposition),1,lab,1
+31,rpc_flood,attack,medium,heavy,False,15,32,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,EVA-Guard (proposition),1,lab,1
+1,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans contre-preuves,1,lab,1
+6,legit_tx_burst,benign,,,False,15,28,1,0,0,4,False,False,,False,,,True,True,False,sans contre-preuves,1,lab,1
+10,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans contre-preuves,1,lab,1
+14,rpc_flood,attack,low,light,False,15,33,1,0,0,4,False,False,,False,,,True,True,True,sans contre-preuves,1,lab,1
+18,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans contre-preuves,1,lab,1
+20,node_restart,benign,,,True,15,21,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans contre-preuves,1,lab,1
+21,legit_tx_burst,benign,,,False,16,32,0,0,0,0,False,False,,False,,,False,,,sans contre-preuves,1,lab,1
+23,indexer_backfill,benign,,,True,12,29,1,0,0,3,False,False,,False,,,True,True,False,sans contre-preuves,1,lab,1
+24,rpc_flood,attack,high,distributed,False,16,28,1,0,0,4,False,False,,False,,,True,True,True,sans contre-preuves,1,lab,1
+31,rpc_flood,attack,medium,heavy,False,15,32,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,sans contre-preuves,1,lab,1
+1,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,1 source suffit,1,lab,1
+6,legit_tx_burst,benign,,,False,15,28,1,0,0,4,False,False,,False,,,True,True,False,1 source suffit,1,lab,1
+10,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,1 source suffit,1,lab,1
+14,rpc_flood,attack,low,light,False,15,33,1,0,0,4,False,False,,False,,,True,True,True,1 source suffit,1,lab,1
+18,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,1 source suffit,1,lab,1
+20,node_restart,benign,,,True,15,21,1,0,0,3,False,False,,False,,,True,True,False,1 source suffit,1,lab,1
+21,legit_tx_burst,benign,,,False,16,32,0,0,0,0,False,False,,False,,,False,,,1 source suffit,1,lab,1
+23,indexer_backfill,benign,,,True,12,29,1,0,0,3,False,False,,False,,,True,True,False,1 source suffit,1,lab,1
+24,rpc_flood,attack,high,distributed,False,16,28,1,0,0,4,False,False,,False,,,True,True,True,1 source suffit,1,lab,1
+31,rpc_flood,attack,medium,heavy,False,15,32,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,1 source suffit,1,lab,1
+1,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans confirmation,1,lab,1
+6,legit_tx_burst,benign,,,False,15,28,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans confirmation,1,lab,1
+10,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans confirmation,1,lab,1
+14,rpc_flood,attack,low,light,False,15,33,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,sans confirmation,1,lab,1
+18,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans confirmation,1,lab,1
+20,node_restart,benign,,,True,15,21,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans confirmation,1,lab,1
+21,legit_tx_burst,benign,,,False,16,32,0,0,0,0,False,False,,False,,,False,,,sans confirmation,1,lab,1
+23,indexer_backfill,benign,,,True,12,29,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans confirmation,1,lab,1
+24,rpc_flood,attack,high,distributed,False,16,28,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,sans confirmation,1,lab,1
+31,rpc_flood,attack,medium,heavy,False,15,32,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,sans confirmation,1,lab,1
+3,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,2,lab,2
+5,rpc_flood,attack,high,light,False,16,28,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1 : ML seul,2,lab,2
+8,rpc_flood,attack,low,heavy,False,16,32,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1 : ML seul,2,lab,2
+9,node_restart,benign,,,True,14,21,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,2,lab,2
+29,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,2,lab,2
+30,legit_tx_burst,benign,,,False,14,29,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,2,lab,2
+32,rpc_flood,attack,medium,distributed,False,13,31,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1 : ML seul,2,lab,2
+33,indexer_backfill,benign,,,True,12,24,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,2,lab,2
+34,indexer_backfill,benign,,,True,15,27,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1 : ML seul,2,lab,2
+3,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1b : ML seul (RF + IF),2,lab,2
+5,rpc_flood,attack,high,light,False,16,28,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1b : ML seul (RF + IF),2,lab,2
+8,rpc_flood,attack,low,heavy,False,16,32,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1b : ML seul (RF + IF),2,lab,2
+9,node_restart,benign,,,True,14,21,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1b : ML seul (RF + IF),2,lab,2
+29,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1b : ML seul (RF + IF),2,lab,2
+30,legit_tx_burst,benign,,,False,14,29,0,0,0,0,False,False,,False,,,False,,,B1b : ML seul (RF + IF),2,lab,2
+32,rpc_flood,attack,medium,distributed,False,13,31,1,1,1,0,True,True,rpc_flood,True,0.0,0.0,True,,,B1b : ML seul (RF + IF),2,lab,2
+33,indexer_backfill,benign,,,True,12,24,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1b : ML seul (RF + IF),2,lab,2
+34,indexer_backfill,benign,,,True,15,27,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1b : ML seul (RF + IF),2,lab,2
+3,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B2 : ML + LLM/RAG,2,lab,2
+5,rpc_flood,attack,high,light,False,16,28,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,B2 : ML + LLM/RAG,2,lab,2
+8,rpc_flood,attack,low,heavy,False,16,32,1,0,0,4,False,False,,False,,,True,True,False,B2 : ML + LLM/RAG,2,lab,2
+9,node_restart,benign,,,True,14,21,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,B2 : ML + LLM/RAG,2,lab,2
+29,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B2 : ML + LLM/RAG,2,lab,2
+30,legit_tx_burst,benign,,,False,14,29,0,0,0,0,False,False,,False,,,False,,,B2 : ML + LLM/RAG,2,lab,2
+32,rpc_flood,attack,medium,distributed,False,13,31,1,1,1,1,True,True,rpc_flood,True,0.0,0.0,True,True,True,B2 : ML + LLM/RAG,2,lab,2
+33,indexer_backfill,benign,,,True,12,24,1,1,0,1,True,False,rpc_flood,False,,,True,False,False,B2 : ML + LLM/RAG,2,lab,2
+34,indexer_backfill,benign,,,True,15,27,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,B2 : ML + LLM/RAG,2,lab,2
+3,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,EVA-Guard (proposition),2,lab,2
+5,rpc_flood,attack,high,light,False,16,28,1,0,0,4,False,False,,False,,,True,True,True,EVA-Guard (proposition),2,lab,2
+8,rpc_flood,attack,low,heavy,False,16,32,1,0,0,4,False,False,,False,,,True,True,False,EVA-Guard (proposition),2,lab,2
+9,node_restart,benign,,,True,14,21,1,0,0,3,False,False,,False,,,True,True,False,EVA-Guard (proposition),2,lab,2
+29,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,EVA-Guard (proposition),2,lab,2
+30,legit_tx_burst,benign,,,False,14,29,0,0,0,0,False,False,,False,,,False,,,EVA-Guard (proposition),2,lab,2
+32,rpc_flood,attack,medium,distributed,False,13,31,1,0,0,4,False,False,,False,,,True,True,True,EVA-Guard (proposition),2,lab,2
+33,indexer_backfill,benign,,,True,12,24,1,0,0,2,False,False,,False,,,True,False,False,EVA-Guard (proposition),2,lab,2
+34,indexer_backfill,benign,,,True,15,27,1,0,0,4,False,False,,False,,,True,True,False,EVA-Guard (proposition),2,lab,2
+3,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans contre-preuves,2,lab,2
+5,rpc_flood,attack,high,light,False,16,28,1,0,0,4,False,False,,False,,,True,True,True,sans contre-preuves,2,lab,2
+8,rpc_flood,attack,low,heavy,False,16,32,1,0,0,4,False,False,,False,,,True,True,False,sans contre-preuves,2,lab,2
+9,node_restart,benign,,,True,14,21,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans contre-preuves,2,lab,2
+29,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans contre-preuves,2,lab,2
+30,legit_tx_burst,benign,,,False,14,29,0,0,0,0,False,False,,False,,,False,,,sans contre-preuves,2,lab,2
+32,rpc_flood,attack,medium,distributed,False,13,31,1,0,0,4,False,False,,False,,,True,True,True,sans contre-preuves,2,lab,2
+33,indexer_backfill,benign,,,True,12,24,1,0,0,2,False,False,,False,,,True,False,False,sans contre-preuves,2,lab,2
+34,indexer_backfill,benign,,,True,15,27,1,0,0,4,False,False,,False,,,True,True,False,sans contre-preuves,2,lab,2
+3,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,1 source suffit,2,lab,2
+5,rpc_flood,attack,high,light,False,16,28,1,0,0,4,False,False,,False,,,True,True,True,1 source suffit,2,lab,2
+8,rpc_flood,attack,low,heavy,False,16,32,1,0,0,4,False,False,,False,,,True,True,False,1 source suffit,2,lab,2
+9,node_restart,benign,,,True,14,21,1,0,0,3,False,False,,False,,,True,True,False,1 source suffit,2,lab,2
+29,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,1 source suffit,2,lab,2
+30,legit_tx_burst,benign,,,False,14,29,0,0,0,0,False,False,,False,,,False,,,1 source suffit,2,lab,2
+32,rpc_flood,attack,medium,distributed,False,13,31,1,0,0,4,False,False,,False,,,True,True,True,1 source suffit,2,lab,2
+33,indexer_backfill,benign,,,True,12,24,1,0,0,2,False,False,,False,,,True,False,False,1 source suffit,2,lab,2
+34,indexer_backfill,benign,,,True,15,27,1,0,0,4,False,False,,False,,,True,True,False,1 source suffit,2,lab,2
+3,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans confirmation,2,lab,2
+5,rpc_flood,attack,high,light,False,16,28,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,sans confirmation,2,lab,2
+8,rpc_flood,attack,low,heavy,False,16,32,1,1,1,2,True,True,rpc_flood,True,2.0,8.0,True,True,False,sans confirmation,2,lab,2
+9,node_restart,benign,,,True,14,21,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans confirmation,2,lab,2
+29,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans confirmation,2,lab,2
+30,legit_tx_burst,benign,,,False,14,29,0,0,0,0,False,False,,False,,,False,,,sans confirmation,2,lab,2
+32,rpc_flood,attack,medium,distributed,False,13,31,1,1,1,1,True,True,rpc_flood,True,0.0,0.0,True,True,True,sans confirmation,2,lab,2
+33,indexer_backfill,benign,,,True,12,24,1,0,0,2,False,False,,False,,,True,False,False,sans confirmation,2,lab,2
+34,indexer_backfill,benign,,,True,15,27,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans confirmation,2,lab,2
+0,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,3,lab,3
+2,indexer_backfill,benign,,,True,12,28,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1 : ML seul,3,lab,3
+7,legit_tx_burst,benign,,,False,14,30,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,3,lab,3
+11,node_restart,benign,,,True,12,18,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,3,lab,3
+12,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1 : ML seul,3,lab,3
+13,rpc_flood,attack,low,heavy,False,14,29,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1 : ML seul,3,lab,3
+17,rpc_flood,attack,high,heavy,False,12,30,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1 : ML seul,3,lab,3
+19,rpc_flood,attack,medium,light,False,13,25,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1 : ML seul,3,lab,3
+0,normal,normal,,,False,-1,-1,1,1,0,0,True,False,rpc_flood,False,,,False,,,B1b : ML seul (RF + IF),3,lab,3
+2,indexer_backfill,benign,,,True,12,28,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1b : ML seul (RF + IF),3,lab,3
+7,legit_tx_burst,benign,,,False,14,30,0,0,0,0,False,False,,False,,,False,,,B1b : ML seul (RF + IF),3,lab,3
+11,node_restart,benign,,,True,12,18,1,1,0,0,True,False,rpc_flood,False,,,True,,,B1b : ML seul (RF + IF),3,lab,3
+12,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B1b : ML seul (RF + IF),3,lab,3
+13,rpc_flood,attack,low,heavy,False,14,29,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1b : ML seul (RF + IF),3,lab,3
+17,rpc_flood,attack,high,heavy,False,12,30,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1b : ML seul (RF + IF),3,lab,3
+19,rpc_flood,attack,medium,light,False,13,25,1,1,1,0,True,True,rpc_flood,True,2.0,2.0,True,,,B1b : ML seul (RF + IF),3,lab,3
+0,normal,normal,,,False,-1,-1,1,1,0,1,True,False,rpc_flood,False,,,False,,,B2 : ML + LLM/RAG,3,lab,3
+2,indexer_backfill,benign,,,True,12,28,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,B2 : ML + LLM/RAG,3,lab,3
+7,legit_tx_burst,benign,,,False,14,30,0,0,0,0,False,False,,False,,,False,,,B2 : ML + LLM/RAG,3,lab,3
+11,node_restart,benign,,,True,12,18,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,B2 : ML + LLM/RAG,3,lab,3
+12,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,B2 : ML + LLM/RAG,3,lab,3
+13,rpc_flood,attack,low,heavy,False,14,29,1,0,0,4,False,False,,False,,,True,True,False,B2 : ML + LLM/RAG,3,lab,3
+17,rpc_flood,attack,high,heavy,False,12,30,1,0,0,4,False,False,,False,,,True,True,False,B2 : ML + LLM/RAG,3,lab,3
+19,rpc_flood,attack,medium,light,False,13,25,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,B2 : ML + LLM/RAG,3,lab,3
+0,normal,normal,,,False,-1,-1,1,0,0,2,False,False,,False,,,False,,,EVA-Guard (proposition),3,lab,3
+2,indexer_backfill,benign,,,True,12,28,1,0,0,4,False,False,,False,,,True,True,False,EVA-Guard (proposition),3,lab,3
+7,legit_tx_burst,benign,,,False,14,30,0,0,0,0,False,False,,False,,,False,,,EVA-Guard (proposition),3,lab,3
+11,node_restart,benign,,,True,12,18,1,0,0,4,False,False,,False,,,True,True,False,EVA-Guard (proposition),3,lab,3
+12,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,EVA-Guard (proposition),3,lab,3
+13,rpc_flood,attack,low,heavy,False,14,29,1,0,0,4,False,False,,False,,,True,True,False,EVA-Guard (proposition),3,lab,3
+17,rpc_flood,attack,high,heavy,False,12,30,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,EVA-Guard (proposition),3,lab,3
+19,rpc_flood,attack,medium,light,False,13,25,1,0,0,4,False,False,,False,,,True,True,True,EVA-Guard (proposition),3,lab,3
+0,normal,normal,,,False,-1,-1,1,0,0,2,False,False,,False,,,False,,,sans contre-preuves,3,lab,3
+2,indexer_backfill,benign,,,True,12,28,1,0,0,4,False,False,,False,,,True,True,False,sans contre-preuves,3,lab,3
+7,legit_tx_burst,benign,,,False,14,30,0,0,0,0,False,False,,False,,,False,,,sans contre-preuves,3,lab,3
+11,node_restart,benign,,,True,12,18,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans contre-preuves,3,lab,3
+12,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans contre-preuves,3,lab,3
+13,rpc_flood,attack,low,heavy,False,14,29,1,0,0,4,False,False,,False,,,True,True,False,sans contre-preuves,3,lab,3
+17,rpc_flood,attack,high,heavy,False,12,30,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,sans contre-preuves,3,lab,3
+19,rpc_flood,attack,medium,light,False,13,25,1,0,0,4,False,False,,False,,,True,True,True,sans contre-preuves,3,lab,3
+0,normal,normal,,,False,-1,-1,1,0,0,2,False,False,,False,,,False,,,1 source suffit,3,lab,3
+2,indexer_backfill,benign,,,True,12,28,1,0,0,4,False,False,,False,,,True,True,False,1 source suffit,3,lab,3
+7,legit_tx_burst,benign,,,False,14,30,0,0,0,0,False,False,,False,,,False,,,1 source suffit,3,lab,3
+11,node_restart,benign,,,True,12,18,1,0,0,4,False,False,,False,,,True,True,False,1 source suffit,3,lab,3
+12,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,1 source suffit,3,lab,3
+13,rpc_flood,attack,low,heavy,False,14,29,1,0,0,4,False,False,,False,,,True,True,False,1 source suffit,3,lab,3
+17,rpc_flood,attack,high,heavy,False,12,30,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,1 source suffit,3,lab,3
+19,rpc_flood,attack,medium,light,False,13,25,1,0,0,4,False,False,,False,,,True,True,True,1 source suffit,3,lab,3
+0,normal,normal,,,False,-1,-1,1,0,0,2,False,False,,False,,,False,,,sans confirmation,3,lab,3
+2,indexer_backfill,benign,,,True,12,28,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans confirmation,3,lab,3
+7,legit_tx_burst,benign,,,False,14,30,0,0,0,0,False,False,,False,,,False,,,sans confirmation,3,lab,3
+11,node_restart,benign,,,True,12,18,1,1,0,1,True,False,rpc_flood,False,,,True,True,False,sans confirmation,3,lab,3
+12,normal,normal,,,False,-1,-1,0,0,0,0,False,False,,False,,,False,,,sans confirmation,3,lab,3
+13,rpc_flood,attack,low,heavy,False,14,29,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,sans confirmation,3,lab,3
+17,rpc_flood,attack,high,heavy,False,12,30,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,False,sans confirmation,3,lab,3
+19,rpc_flood,attack,medium,light,False,13,25,1,1,1,1,True,True,rpc_flood,True,2.0,2.0,True,True,True,sans confirmation,3,lab,3

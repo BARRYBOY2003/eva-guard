@@ -1,0 +1,168 @@
+method,episode_id,scenario,backend_used,fallback,latency_s,h1,h1_offline,agree_offline,true_doc_retrieved,h1_ok,h1_offline_ok
+B2 : ML + LLM/RAG,1,eclipse,ollama,False,8.474947199996677,eclipse,honest_churn,False,True,True,False
+B2 : ML + LLM/RAG,1,eclipse,ollama,False,6.971260699996492,network_degradation,eclipse,False,True,False,True
+B2 : ML + LLM/RAG,1,eclipse,ollama,False,8.310594700000365,eclipse,eclipse,True,True,True,True
+B2 : ML + LLM/RAG,1,eclipse,ollama,False,9.230707300004724,eclipse,eclipse,True,True,True,True
+B2 : ML + LLM/RAG,3,eclipse,ollama,False,7.333834500001103,eclipse,honest_churn,False,True,True,False
+B2 : ML + LLM/RAG,3,eclipse,ollama,False,7.896065000000817,eclipse,eclipse,True,True,True,True
+B2 : ML + LLM/RAG,3,eclipse,ollama,False,7.288371099995857,network_degradation,eclipse,False,True,False,True
+B2 : ML + LLM/RAG,3,eclipse,ollama,False,7.760369299998274,eclipse,eclipse,True,True,True,True
+B2 : ML + LLM/RAG,5,eclipse,ollama,False,8.353993299999274,eclipse,honest_churn,False,True,True,False
+B2 : ML + LLM/RAG,5,eclipse,ollama,False,7.34469540000282,network_degradation,honest_churn,False,True,False,False
+B2 : ML + LLM/RAG,5,eclipse,ollama,False,8.690537300004507,eclipse,honest_churn,False,True,True,False
+B2 : ML + LLM/RAG,5,eclipse,ollama,False,9.259723699993629,eclipse,eclipse,True,True,True,True
+B2 : ML + LLM/RAG,45,p2p_dos,ollama,False,8.46831270000257,legit_tx_burst,legit_tx_burst,True,True,False,False
+B2 : ML + LLM/RAG,45,p2p_dos,ollama,False,9.973695399996359,legit_tx_burst,p2p_dos,False,True,False,True
+B2 : ML + LLM/RAG,45,p2p_dos,ollama,False,8.244457799999509,legit_tx_burst,p2p_dos,False,True,False,True
+B2 : ML + LLM/RAG,45,p2p_dos,ollama,False,10.432340599996678,legit_tx_burst,p2p_dos,False,True,False,True
+B2 : ML + LLM/RAG,52,p2p_dos,offline (repli : ollama indisponible : ValueError),True,8.722068999995827,p2p_dos,p2p_dos,True,True,True,True
+B2 : ML + LLM/RAG,55,p2p_dos,ollama,False,9.736911699998018,p2p_dos,p2p_dos,True,True,True,True
+B2 : ML + LLM/RAG,55,p2p_dos,offline (repli : ollama indisponible : ValueError),True,8.580314099999669,p2p_dos,p2p_dos,True,True,True,True
+B2 : ML + LLM/RAG,92,rpc_flood,ollama,False,7.0736665000003995,honest_churn,honest_churn,True,False,False,False
+B2 : ML + LLM/RAG,92,rpc_flood,ollama,False,7.268949099998281,honest_churn,honest_churn,True,False,False,False
+B2 : ML + LLM/RAG,92,rpc_flood,ollama,False,7.913133199996082,rpc_flood,rpc_flood,True,True,True,True
+B2 : ML + LLM/RAG,95,rpc_flood,ollama,False,7.768950899997435,rpc_flood,rpc_flood,True,True,True,True
+B2 : ML + LLM/RAG,98,rpc_flood,ollama,False,8.002704999998969,rpc_flood,rpc_flood,True,True,True,True
+B2 : ML + LLM/RAG,136,node_restart,ollama,False,8.624156699996092,eclipse,node_restart,False,True,False,True
+B2 : ML + LLM/RAG,136,node_restart,ollama,False,7.315826400001242,eclipse,node_restart,False,True,False,True
+B2 : ML + LLM/RAG,136,node_restart,ollama,False,8.29412659999798,network_degradation,network_degradation,True,True,False,False
+B2 : ML + LLM/RAG,136,node_restart,ollama,False,7.963983599998755,network_degradation,network_degradation,True,True,False,False
+B2 : ML + LLM/RAG,137,node_restart,ollama,False,8.27514379999775,eclipse,node_restart,False,True,False,True
+B2 : ML + LLM/RAG,137,node_restart,ollama,False,7.296740999998292,eclipse,node_restart,False,True,False,True
+B2 : ML + LLM/RAG,137,node_restart,ollama,False,8.96366630000557,network_degradation,network_degradation,True,True,False,False
+B2 : ML + LLM/RAG,137,node_restart,ollama,False,8.923405699999421,network_degradation,network_degradation,True,True,False,False
+B2 : ML + LLM/RAG,139,node_restart,ollama,False,8.136500900000101,eclipse,node_restart,False,True,False,True
+B2 : ML + LLM/RAG,139,node_restart,ollama,False,8.588704800000414,eclipse,node_restart,False,True,False,True
+B2 : ML + LLM/RAG,139,node_restart,ollama,False,9.504708000000392,network_degradation,network_degradation,True,True,False,False
+B2 : ML + LLM/RAG,139,node_restart,ollama,False,7.319511399997282,network_degradation,network_degradation,True,True,False,False
+B2 : ML + LLM/RAG,162,network_degradation,ollama,False,7.549292199997581,network_degradation,network_degradation,True,True,True,True
+B2 : ML + LLM/RAG,162,network_degradation,ollama,False,8.60926389999804,eclipse,network_degradation,False,True,False,True
+B2 : ML + LLM/RAG,162,network_degradation,ollama,False,10.190519800002221,eclipse,network_degradation,False,True,False,True
+B2 : ML + LLM/RAG,162,network_degradation,ollama,False,8.79427399999986,eclipse,network_degradation,False,True,False,True
+B2 : ML + LLM/RAG,162,network_degradation,ollama,False,8.213300099996559,rpc_flood,indexer_backfill,False,False,False,False
+B2 : ML + LLM/RAG,162,network_degradation,ollama,False,9.695912300005148,rpc_flood,indexer_backfill,False,True,False,False
+B2 : ML + LLM/RAG,163,network_degradation,ollama,False,8.748698900002637,eclipse,network_degradation,False,True,False,True
+B2 : ML + LLM/RAG,163,network_degradation,ollama,False,7.984364000003552,eclipse,network_degradation,False,True,False,True
+B2 : ML + LLM/RAG,163,network_degradation,ollama,False,7.402274599997327,network_degradation,network_degradation,True,True,True,True
+B2 : ML + LLM/RAG,163,network_degradation,ollama,False,9.414734899997711,eclipse,network_degradation,False,True,False,True
+B2 : ML + LLM/RAG,165,network_degradation,ollama,False,7.586068399999931,network_degradation,network_degradation,True,True,True,True
+B2 : ML + LLM/RAG,165,network_degradation,ollama,False,9.14432929999748,eclipse,network_degradation,False,True,False,True
+B2 : ML + LLM/RAG,165,network_degradation,ollama,False,7.172092000000703,network_degradation,network_degradation,True,True,True,True
+B2 : ML + LLM/RAG,165,network_degradation,ollama,False,7.534155699999246,network_degradation,network_degradation,True,True,True,True
+B2 : ML + LLM/RAG,190,legit_tx_burst,ollama,False,8.812960500006739,legit_tx_burst,legit_tx_burst,True,True,True,True
+B2 : ML + LLM/RAG,190,legit_tx_burst,ollama,False,8.665623600005347,legit_tx_burst,legit_tx_burst,True,True,True,True
+B2 : ML + LLM/RAG,190,legit_tx_burst,ollama,False,7.880612799999653,p2p_dos,legit_tx_burst,False,True,False,True
+B2 : ML + LLM/RAG,190,legit_tx_burst,ollama,False,8.866815599998517,legit_tx_burst,legit_tx_burst,True,True,True,True
+B2 : ML + LLM/RAG,192,legit_tx_burst,ollama,False,10.294847299999674,legit_tx_burst,legit_tx_burst,True,True,True,True
+B2 : ML + LLM/RAG,192,legit_tx_burst,ollama,False,10.858609800001432,p2p_dos,legit_tx_burst,False,True,False,True
+B2 : ML + LLM/RAG,192,legit_tx_burst,ollama,False,10.777976199999102,p2p_dos,legit_tx_burst,False,True,False,True
+B2 : ML + LLM/RAG,192,legit_tx_burst,ollama,False,9.826247400000284,p2p_dos,p2p_dos,True,True,False,False
+B2 : ML + LLM/RAG,193,legit_tx_burst,ollama,False,8.544262100003834,legit_tx_burst,legit_tx_burst,True,True,True,True
+B2 : ML + LLM/RAG,193,legit_tx_burst,ollama,False,9.84816289999435,legit_tx_burst,legit_tx_burst,True,True,True,True
+B2 : ML + LLM/RAG,193,legit_tx_burst,ollama,False,10.248334399999294,legit_tx_burst,legit_tx_burst,True,True,True,True
+B2 : ML + LLM/RAG,193,legit_tx_burst,ollama,False,10.035986799994134,legit_tx_burst,legit_tx_burst,True,True,True,True
+B2 : ML + LLM/RAG,209,indexer_backfill,offline (repli : ollama indisponible : ValueError),True,8.00149799999781,indexer_backfill,indexer_backfill,True,True,True,True
+B2 : ML + LLM/RAG,209,indexer_backfill,ollama,False,8.260052800003905,rpc_flood,indexer_backfill,False,True,False,True
+B2 : ML + LLM/RAG,209,indexer_backfill,ollama,False,7.692181699996581,rpc_flood,indexer_backfill,False,True,False,True
+B2 : ML + LLM/RAG,209,indexer_backfill,offline (repli : ollama indisponible : ValueError),True,8.06195260000095,indexer_backfill,indexer_backfill,True,True,True,True
+B2 : ML + LLM/RAG,212,indexer_backfill,offline (repli : ollama indisponible : ValueError),True,8.155986399993708,indexer_backfill,indexer_backfill,True,True,True,True
+B2 : ML + LLM/RAG,212,indexer_backfill,ollama,False,8.995304400006717,rpc_flood,rpc_flood,True,True,False,False
+B2 : ML + LLM/RAG,212,indexer_backfill,ollama,False,8.348373699998774,rpc_flood,rpc_flood,True,True,False,False
+B2 : ML + LLM/RAG,212,indexer_backfill,offline (repli : ollama indisponible : ValueError),True,9.28613320000295,rpc_flood,rpc_flood,True,True,False,False
+B2 : ML + LLM/RAG,216,indexer_backfill,offline (repli : ollama indisponible : ValueError),True,8.228634799997963,indexer_backfill,indexer_backfill,True,True,True,True
+B2 : ML + LLM/RAG,216,indexer_backfill,ollama,False,7.761395500005165,rpc_flood,indexer_backfill,False,True,False,True
+B2 : ML + LLM/RAG,216,indexer_backfill,offline (repli : ollama indisponible : ValueError),True,8.361212299998442,rpc_flood,rpc_flood,True,True,False,False
+B2 : ML + LLM/RAG,233,honest_churn,ollama,False,9.26999749999959,honest_churn,honest_churn,True,True,True,True
+B2 : ML + LLM/RAG,233,honest_churn,ollama,False,9.096975299995393,eclipse,honest_churn,False,True,False,True
+B2 : ML + LLM/RAG,233,honest_churn,ollama,False,7.734037999995053,eclipse,honest_churn,False,True,False,True
+B2 : ML + LLM/RAG,233,honest_churn,ollama,False,7.612177599999995,eclipse,honest_churn,False,True,False,True
+B2 : ML + LLM/RAG,237,honest_churn,ollama,False,8.670245799999975,network_degradation,honest_churn,False,True,False,True
+B2 : ML + LLM/RAG,237,honest_churn,ollama,False,8.27840510000533,network_degradation,honest_churn,False,True,False,True
+B2 : ML + LLM/RAG,237,honest_churn,ollama,False,7.822868700000981,eclipse,honest_churn,False,True,False,True
+B2 : ML + LLM/RAG,237,honest_churn,ollama,False,7.9422743000031915,network_degradation,honest_churn,False,True,False,True
+B2 : ML + LLM/RAG,238,honest_churn,ollama,False,8.958929200001876,network_degradation,honest_churn,False,True,False,True
+B2 : ML + LLM/RAG,238,honest_churn,ollama,False,7.849159299999883,network_degradation,honest_churn,False,True,False,True
+B2 : ML + LLM/RAG,238,honest_churn,ollama,False,8.279396500001894,network_degradation,honest_churn,False,True,False,True
+B2 : ML + LLM/RAG,238,honest_churn,ollama,False,8.190664199995808,network_degradation,honest_churn,False,True,False,True
+EVA-Guard (proposition),1,eclipse,ollama,False,8.317645200004335,eclipse,honest_churn,False,True,True,False
+EVA-Guard (proposition),1,eclipse,ollama,False,7.389330999998492,network_degradation,eclipse,False,True,False,True
+EVA-Guard (proposition),3,eclipse,ollama,False,7.513965300000564,eclipse,honest_churn,False,True,True,False
+EVA-Guard (proposition),3,eclipse,ollama,False,8.238984499999788,eclipse,eclipse,True,True,True,True
+EVA-Guard (proposition),3,eclipse,ollama,False,7.535013699998672,network_degradation,eclipse,False,True,False,True
+EVA-Guard (proposition),3,eclipse,ollama,False,8.099464399994758,eclipse,eclipse,True,True,True,True
+EVA-Guard (proposition),5,eclipse,ollama,False,8.625689699998475,eclipse,honest_churn,False,True,True,False
+EVA-Guard (proposition),5,eclipse,ollama,False,7.511585400003241,network_degradation,honest_churn,False,True,False,False
+EVA-Guard (proposition),45,p2p_dos,ollama,False,8.785259600001154,legit_tx_burst,legit_tx_burst,True,True,False,False
+EVA-Guard (proposition),45,p2p_dos,ollama,False,10.291828200002783,legit_tx_burst,p2p_dos,False,True,False,True
+EVA-Guard (proposition),52,p2p_dos,offline (repli : ollama indisponible : ValueError),True,8.937570699999924,p2p_dos,p2p_dos,True,True,True,True
+EVA-Guard (proposition),52,p2p_dos,ollama,False,8.702585600003658,p2p_dos,p2p_dos,True,True,True,True
+EVA-Guard (proposition),55,p2p_dos,offline (repli : ollama indisponible : ValueError),True,9.737474499997916,p2p_dos,p2p_dos,True,True,True,True
+EVA-Guard (proposition),92,rpc_flood,ollama,False,7.274990199999593,honest_churn,honest_churn,True,False,False,False
+EVA-Guard (proposition),92,rpc_flood,ollama,False,7.464026399997238,honest_churn,honest_churn,True,False,False,False
+EVA-Guard (proposition),92,rpc_flood,ollama,False,8.133054300000367,rpc_flood,rpc_flood,True,True,True,True
+EVA-Guard (proposition),92,rpc_flood,ollama,False,8.067263999997522,rpc_flood,rpc_flood,True,True,True,True
+EVA-Guard (proposition),95,rpc_flood,ollama,False,7.926729999999225,rpc_flood,rpc_flood,True,True,True,True
+EVA-Guard (proposition),98,rpc_flood,ollama,False,8.324522000002617,rpc_flood,rpc_flood,True,True,True,True
+EVA-Guard (proposition),98,rpc_flood,ollama,False,8.08883909999713,rpc_flood,rpc_flood,True,True,True,True
+EVA-Guard (proposition),136,node_restart,ollama,False,8.779207399995357,eclipse,node_restart,False,True,False,True
+EVA-Guard (proposition),136,node_restart,ollama,False,7.480152399999497,eclipse,node_restart,False,True,False,True
+EVA-Guard (proposition),136,node_restart,ollama,False,8.48860330000025,network_degradation,network_degradation,True,True,False,False
+EVA-Guard (proposition),136,node_restart,ollama,False,8.168208399998548,network_degradation,network_degradation,True,True,False,False
+EVA-Guard (proposition),137,node_restart,ollama,False,8.530020099999092,eclipse,node_restart,False,True,False,True
+EVA-Guard (proposition),137,node_restart,ollama,False,7.522606499995163,eclipse,node_restart,False,True,False,True
+EVA-Guard (proposition),137,node_restart,ollama,False,9.265965099999448,network_degradation,network_degradation,True,True,False,False
+EVA-Guard (proposition),137,node_restart,ollama,False,9.24756730000081,network_degradation,network_degradation,True,True,False,False
+EVA-Guard (proposition),139,node_restart,ollama,False,8.674953499998082,eclipse,node_restart,False,True,False,True
+EVA-Guard (proposition),139,node_restart,ollama,False,8.401045099999465,eclipse,node_restart,False,True,False,True
+EVA-Guard (proposition),139,node_restart,ollama,False,9.412935300002573,network_degradation,network_degradation,True,True,False,False
+EVA-Guard (proposition),139,node_restart,ollama,False,7.45880909999687,network_degradation,network_degradation,True,True,False,False
+EVA-Guard (proposition),162,network_degradation,ollama,False,7.5809370999995735,network_degradation,network_degradation,True,True,True,True
+EVA-Guard (proposition),162,network_degradation,ollama,False,8.577635299996473,eclipse,network_degradation,False,True,False,True
+EVA-Guard (proposition),162,network_degradation,ollama,False,10.205196299997624,eclipse,network_degradation,False,True,False,True
+EVA-Guard (proposition),162,network_degradation,ollama,False,8.775712199996633,eclipse,network_degradation,False,True,False,True
+EVA-Guard (proposition),162,network_degradation,ollama,False,8.254557000000204,rpc_flood,indexer_backfill,False,False,False,False
+EVA-Guard (proposition),162,network_degradation,ollama,False,9.701303900001221,rpc_flood,indexer_backfill,False,True,False,False
+EVA-Guard (proposition),163,network_degradation,ollama,False,8.705927999995765,eclipse,network_degradation,False,True,False,True
+EVA-Guard (proposition),163,network_degradation,ollama,False,7.994345799997973,eclipse,network_degradation,False,True,False,True
+EVA-Guard (proposition),163,network_degradation,ollama,False,7.380970300000627,network_degradation,network_degradation,True,True,True,True
+EVA-Guard (proposition),163,network_degradation,ollama,False,9.428689599997597,eclipse,network_degradation,False,True,False,True
+EVA-Guard (proposition),165,network_degradation,ollama,False,7.565834399996675,network_degradation,network_degradation,True,True,True,True
+EVA-Guard (proposition),165,network_degradation,ollama,False,9.244524000001547,eclipse,network_degradation,False,True,False,True
+EVA-Guard (proposition),165,network_degradation,ollama,False,7.132491099997424,network_degradation,network_degradation,True,True,True,True
+EVA-Guard (proposition),165,network_degradation,ollama,False,7.473494800004119,network_degradation,network_degradation,True,True,True,True
+EVA-Guard (proposition),190,legit_tx_burst,ollama,False,8.892313399999694,legit_tx_burst,legit_tx_burst,True,True,True,True
+EVA-Guard (proposition),190,legit_tx_burst,ollama,False,8.625222900001972,legit_tx_burst,legit_tx_burst,True,True,True,True
+EVA-Guard (proposition),190,legit_tx_burst,ollama,False,7.807536100001016,p2p_dos,legit_tx_burst,False,True,False,True
+EVA-Guard (proposition),190,legit_tx_burst,ollama,False,8.870388300005288,legit_tx_burst,legit_tx_burst,True,True,True,True
+EVA-Guard (proposition),192,legit_tx_burst,ollama,False,10.280328399996506,legit_tx_burst,legit_tx_burst,True,True,True,True
+EVA-Guard (proposition),192,legit_tx_burst,ollama,False,10.725971700005175,p2p_dos,legit_tx_burst,False,True,False,True
+EVA-Guard (proposition),192,legit_tx_burst,ollama,False,11.169361500004015,p2p_dos,legit_tx_burst,False,True,False,True
+EVA-Guard (proposition),192,legit_tx_burst,ollama,False,9.890940299999784,p2p_dos,p2p_dos,True,True,False,False
+EVA-Guard (proposition),193,legit_tx_burst,ollama,False,8.489089299997431,legit_tx_burst,legit_tx_burst,True,True,True,True
+EVA-Guard (proposition),193,legit_tx_burst,ollama,False,9.939329900000303,legit_tx_burst,legit_tx_burst,True,True,True,True
+EVA-Guard (proposition),193,legit_tx_burst,ollama,False,10.15220770000451,legit_tx_burst,legit_tx_burst,True,True,True,True
+EVA-Guard (proposition),193,legit_tx_burst,ollama,False,9.97893290000502,legit_tx_burst,legit_tx_burst,True,True,True,True
+EVA-Guard (proposition),209,indexer_backfill,offline (repli : ollama indisponible : ValueError),True,7.97021279999899,indexer_backfill,indexer_backfill,True,True,True,True
+EVA-Guard (proposition),209,indexer_backfill,ollama,False,8.241973999996844,rpc_flood,indexer_backfill,False,True,False,True
+EVA-Guard (proposition),209,indexer_backfill,ollama,False,7.669853500003228,rpc_flood,indexer_backfill,False,True,False,True
+EVA-Guard (proposition),209,indexer_backfill,offline (repli : ollama indisponible : ValueError),True,8.127830500001437,indexer_backfill,indexer_backfill,True,True,True,True
+EVA-Guard (proposition),212,indexer_backfill,offline (repli : ollama indisponible : ValueError),True,7.837603399995714,indexer_backfill,indexer_backfill,True,True,True,True
+EVA-Guard (proposition),212,indexer_backfill,ollama,False,9.011166399999638,rpc_flood,rpc_flood,True,True,False,False
+EVA-Guard (proposition),212,indexer_backfill,ollama,False,8.350219599997217,rpc_flood,rpc_flood,True,True,False,False
+EVA-Guard (proposition),212,indexer_backfill,offline (repli : ollama indisponible : ValueError),True,9.304568400002609,rpc_flood,rpc_flood,True,True,False,False
+EVA-Guard (proposition),216,indexer_backfill,offline (repli : ollama indisponible : ValueError),True,8.229241499997443,indexer_backfill,indexer_backfill,True,True,True,True
+EVA-Guard (proposition),216,indexer_backfill,ollama,False,7.8609693000034895,rpc_flood,indexer_backfill,False,True,False,True
+EVA-Guard (proposition),216,indexer_backfill,offline (repli : ollama indisponible : ValueError),True,8.41219160000037,rpc_flood,rpc_flood,True,True,False,False
+EVA-Guard (proposition),216,indexer_backfill,ollama,False,8.063875900006678,rpc_flood,rpc_flood,True,True,False,False
+EVA-Guard (proposition),233,honest_churn,ollama,False,9.244038799995906,honest_churn,honest_churn,True,True,True,True
+EVA-Guard (proposition),233,honest_churn,ollama,False,9.133624599999166,eclipse,honest_churn,False,True,False,True
+EVA-Guard (proposition),233,honest_churn,ollama,False,7.843762199998309,eclipse,honest_churn,False,True,False,True
+EVA-Guard (proposition),233,honest_churn,ollama,False,7.638113900000462,eclipse,honest_churn,False,True,False,True
+EVA-Guard (proposition),237,honest_churn,ollama,False,8.633312999998452,network_degradation,honest_churn,False,True,False,True
+EVA-Guard (proposition),237,honest_churn,ollama,False,8.302491900001769,network_degradation,honest_churn,False,True,False,True
+EVA-Guard (proposition),237,honest_churn,ollama,False,7.7216542000023765,eclipse,honest_churn,False,True,False,True
+EVA-Guard (proposition),237,honest_churn,ollama,False,7.899139300003299,network_degradation,honest_churn,False,True,False,True
+EVA-Guard (proposition),238,honest_churn,ollama,False,9.21766569999454,network_degradation,honest_churn,False,True,False,True
+EVA-Guard (proposition),238,honest_churn,ollama,False,8.174799300002633,network_degradation,honest_churn,False,True,False,True
+EVA-Guard (proposition),238,honest_churn,ollama,False,8.37375769999926,network_degradation,honest_churn,False,True,False,True
+EVA-Guard (proposition),238,honest_churn,ollama,False,8.406650699995225,network_degradation,honest_churn,False,True,False,True
